@@ -1,5 +1,53 @@
-<div class="grid-container">
-  <div class="grid-item" [routerLink]="['/giovanni']">Giovanni Dávila</div>
-  <div class="grid-item" [routerLink]="['/luisjara']">Luis Jara</div>
-  <div class="grid-item" [routerLink]="['/compañero2']">Compañero 2</div>
-</div>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Ouija</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="cyber-border">
+            <div class="title-container">
+                <h1 class="cyber-title">Cyber Ouija</h1>
+                <p class="subtitle">
+                    Primer repositorio de Git trabajando en proyecto Angular utilizando 
+                    <span class="highlight">RouterLink</span> para la navegación entre componentes
+                </p>
+            </div>
+            
+            <div class="grid-container">
+                <div class="grid-item" [routerLink]="['/giovanni']">
+                    <i class="fas fa-user"></i>
+                    Giovanni Dávila
+                </div>
+                <div class="grid-item" [routerLink]="['/luisjara']">
+                    <i class="fas fa-user"></i>
+                    Luis Jara
+                </div>
+                <div class="grid-item" [routerLink]="['/compañero2']">
+                    <i class="fas fa-user"></i>
+                    Compañero 1
+                </div>
+                <div class="grid-item" [routerLink]="['/compañero2']">
+                    <i class="fas fa-user"></i>
+                    Compañero 2
+                </div>
+                <div class="grid-item" [routerLink]="['/compañero2']">
+                    <i class="fas fa-user"></i>
+                    Compañero 3
+                </div>
+                <div class="grid-item" [routerLink]="['/compañero2']">
+                    <i class="fas fa-user"></i>
+                    Compañero 4
+                </div>
+            </div>
+            
+            <div class="footer">
+                <p>Cyber Ouija &copy; 2025 - Proyecto Angular con navegación</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
