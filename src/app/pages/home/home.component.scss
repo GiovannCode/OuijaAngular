@@ -1,0 +1,22 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 30px;
+  text-align: center;
+}
+
+.grid-item {
+  background: #4c3a69;
+  color: white;
+  font-weight: bold;
+  border-radius: 12px;
+  padding: 40px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.grid-item:hover {
+  background: #6a4fa3;
+  transform: scale(1.05);
+}
