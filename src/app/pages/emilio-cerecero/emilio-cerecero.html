@@ -1,1 +1,55 @@
-<p>emilio-cerecero works!</p>
+<body>
+    <div class="galaxy-card" [class.active]="isActive">
+  <div class="universe-background">
+    <div class="nebula nebula-1"></div>
+    <div class="nebula nebula-2"></div>
+    <div class="stars-layer"></div>
+    <div class="shooting-stars"></div>
+  </div>
+  
+  <div class="card-container">
+    <div class="card-content">
+      <div class="holographic-effect"></div>
+      <div class="energy-orbits">
+        <div class="orbit orbit-1"></div>
+        <div class="orbit orbit-2"></div>
+        <div class="orbit orbit-3"></div>
+      </div>
+      
+      <div class="profile-core">
+        <div class="quantum-avatar">
+          <div class="avatar-glow"></div>
+          <div class="avatar-pulse"></div>
+          <div class="avatar-image">
+            <div class="avatar-inner">
+              <span class="initials">JEC</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="info-beam">
+          <h1 class="cosmic-name">Jose Emilio Cerecero Tellez</h1>
+          <div class="title-constellation">
+            <h2 class="stellar-title">Desarrollo De Software Multiplataforma</h2>
+            <div class="title-underline"></div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="tech-orbit">
+        <div class="tech-satellites">
+          <div class="satellite" *ngFor="let tech of technologies" [style.--delay]="tech.delay">
+            <div class="satellite-glow"></div>
+            <span class="tech-icon">{{tech.icon}}</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="cosmic-particles">
+        <div class="particle" *ngFor="let particle of particles" [style.--size]="particle.size" 
+             [style.--x]="particle.x" [style.--y]="particle.y" [style.--delay]="particle.delay"></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
